@@ -25,11 +25,11 @@ public class product {
 		this.price = price;
 	}
 	
-	public product(int id, String name, String price) {
+	public product(int id, String name, int i) {
 		super();
 		this.id = id;
 		this.name = name;
-		this.price = price;
+		this.price = i;
 	}
 
 	
