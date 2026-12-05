@@ -2,7 +2,7 @@ package Collections;
 
 import java.util.concurrent.CompletableFuture;
 
-public class Products implements Comparable<Products> {
+public class Products  {
 	
 
     private int id = 12;
@@ -49,9 +49,5 @@ public class Products implements Comparable<Products> {
         return "Products [id=" + id + ", name=" + name + ", price=" + price + "]";
     }
 
-	@Override
-	public int compareTo(Products o) {
-		// TODO Auto-generated method stub
-		return this.price-o.price;
-	}
+	
 }
